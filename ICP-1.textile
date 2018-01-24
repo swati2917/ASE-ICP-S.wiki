@@ -1,0 +1,13 @@
+1. GITHUB: Github account was already there. Hence could not include the screenshots of the installation.
+2. ZENHUB: Installed the Zenhub plug-in
+3. CREATELY: 
+4. WEBSTORM,BRACKETS IDE'S:
+5. ANDROID STUDIO:
+   Installed Java and Android studio in the system.
+   Initially faced issues with the installation of Java where we received the error saying 'Javac is not recognised 
+   command' but fixed later on after finding out it was an issue with the environment variable PATH.
+   Received the following error:
+   
+   
+6. IONIC INSTALLATION:
+7. NODE/NPM:
