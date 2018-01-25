@@ -1,7 +1,7 @@
-1. GITHUB: Github account was already there. Hence could not include the screenshots of the installation.
-2. ZENHUB: Installed the Zenhub plug-in
-3. CREATELY: 
-4. WEBSTORM,BRACKETS IDE'S:
+1. GIT HUB: Github account was already there. Hence could not include the screenshots of the installation.
+2. ZEN HUB: Installed the Zen hub plug-in
+3. CREATLY: Downloaded and signed up and installation was pretty simple and manageable
+4. WEB STORM,BRACKETS IDE'S: Was already familiar with brackets and webstorm initially faced issue with the license agreement but was able to figure out the free version
 5. ANDROID STUDIO:
    Installed Java and Android studio in the system.
    Initially faced issues with the installation of Java where we received the error saying 'Javac is not recognised 
@@ -9,5 +9,5 @@
    Received the following error:
    
    
-6. IONIC INSTALLATION:
-7. NODE/NPM:
+6. IONIC INSTALLATION: Checked the version using command prompt.
+7. NODE/NPM: Checked the version using command prompt.
