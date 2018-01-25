@@ -4,6 +4,7 @@
 2. ZEN HUB: Installed the Zen hub plug-in
 3. CREATLY: Downloaded and signed up and installation was pretty simple and manageable
 4. WEB STORM,BRACKETS IDE'S: Was already familiar with brackets and webstorm initially faced issue with the license agreement but was able to figure out the free version
+!https://github.com/swati2917/lab-assignment/blob/master/documentation/brackets.JPG!
 5. ANDROID STUDIO:
    Installed Java and Android studio in the system.
    Initially faced issues with the installation of Java where we received the error saying 'Javac is not recognised 
