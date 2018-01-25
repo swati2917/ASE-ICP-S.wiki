@@ -1,4 +1,4 @@
-!https://docs.google.com/document/d/1W8ookx7zJb1qgY72gI_FTvjyHi1F3I_-VD9r8dFZ52o/edit!"
+!https://docs.google.com/document/d/1W8ookx7zJb1qgY72gI_FTvjyHi1F3I_-VD9r8dFZ52o/edit!
 "INSTALLATION SCREENSHOTS":file:///C:/Users/SWATI/Downloads/ICP-1.pdf
 1. GIT HUB: Github account was already there. Hence could not include the screenshots of the installation.
 2. ZEN HUB: Installed the Zen hub plug-in
