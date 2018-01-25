@@ -13,4 +13,4 @@
    
 6. IONIC INSTALLATION: Checked the version using command prompt.
 7. NODE/NPM: Checked the version using command prompt.
-!(https://github.com/swati2917/lab-assignment/blob/master/documentation/java.JPG)
+![] (https://github.com/swati2917/lab-assignment/blob/master/documentation/java.JPG)
