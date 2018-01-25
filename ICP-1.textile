@@ -1,4 +1,4 @@
-
+!https://github.com/swati2917/lab-assignment/blob/master/documentation/java.JPG!
 
 1. GIT HUB: Github account was already there. Hence could not include the screenshots of the installation.
 2. ZEN HUB: Installed the Zen hub plug-in
