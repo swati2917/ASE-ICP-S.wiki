@@ -1,5 +1,5 @@
 
-"InstallationScreenshots":file:///C:/Users/SWATI/Downloads/ICP-1.pdf
+
 1. GIT HUB: Github account was already there. Hence could not include the screenshots of the installation.
 2. ZEN HUB: Installed the Zen hub plug-in
 3. CREATLY: Downloaded and signed up and installation was pretty simple and manageable
@@ -13,4 +13,4 @@
    
 6. IONIC INSTALLATION: Checked the version using command prompt.
 7. NODE/NPM: Checked the version using command prompt.
-![](https://github.com/swati2917/lab-assignment/blob/master/documentation/java.JPG)
+!(https://github.com/swati2917/lab-assignment/blob/master/documentation/java.JPG)
