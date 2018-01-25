@@ -1,4 +1,4 @@
-!https://github.com/swati2917/lab-assignment/blob/master/documentation/java.JPG!
+
 
 1. GIT HUB: Github account was already there. Hence could not include the screenshots of the installation.
 2. ZEN HUB: Installed the Zen hub plug-in
@@ -9,6 +9,7 @@
    Initially faced issues with the installation of Java where we received the error saying 'Javac is not recognised 
    command' but fixed later on after finding out it was an issue with the environment variable PATH.
    Received the following error:
+!https://github.com/swati2917/lab-assignment/blob/master/documentation/java.JPG!
    
    
 6. IONIC INSTALLATION: Checked the version using command prompt.
