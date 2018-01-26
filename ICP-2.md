@@ -6,3 +6,5 @@ This contains a single page application and it does the following:
 ![](https://github.com/swati2917/lab-assignment/blob/master/documentation/ICP_2_CODE.JPG)
 
 ![](https://github.com/swati2917/lab-assignment/blob/master/documentation/ICP_2_CODEE.JPG)
+
+![](https://github.com/swati2917/lab-assignment/blob/master/documentation/ICP_2_WEATHER.JPG)
