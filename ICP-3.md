@@ -15,7 +15,7 @@ IBM ACCOUNT
 PUNCH IN THE FOOD ITEM NAME TO KNOW CALORIES AND WEIGHT
 ![](https://github.com/swati2917/lab-assignment/blob/master/ICP%203/documentation/3.JPG)
 ASKING FOR CREDENTIALS 
-![](![](https://github.com/swati2917/lab-assignment/blob/master/ICP%203/documentation/4.JPG))
+![](![](https://github.com/swati2917/lab-assignment/blob/master/ICP%203/documentation/4.JPG)
 
 
 WATSON TEXT TO SPEECH TEST RUN
