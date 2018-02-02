@@ -10,9 +10,14 @@ PROCEDURE:
 register with Edamam and IBM to use their APIs
 ![](https://github.com/swati2917/lab-assignment/blob/master/ICP%203/documentation/2.JPG)
 
+IBM ACCOUNT 
+![](https://github.com/swati2917/lab-assignment/blob/master/ICP%203/documentation/ibm%20cloud%20account.JPG)
 
 
+ASKING FOR CREDENTIALS 
 ![](https://github.com/swati2917/lab-assignment/blob/master/ICP%203/documentation/3.JPG)
+WATSON TEXT TO SPEECH TEST RUN
+![](https://github.com/swati2917/lab-assignment/blob/master/ICP%203/documentation/watson%20speech.JPG)
 
 
 ![](https://github.com/swati2917/lab-assignment/blob/master/ICP%203/documentation/4.JPG)
