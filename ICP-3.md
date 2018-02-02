@@ -8,3 +8,12 @@ FEATURES:
 
 PROCEDURE:
 register with Edamam and IBM to use their APIs
+![](https://github.com/swati2917/lab-assignment/blob/master/ICP%203/documentation/2.JPG)
+
+
+
+![](https://github.com/swati2917/lab-assignment/blob/master/ICP%203/documentation/3.JPG)
+
+
+![](https://github.com/swati2917/lab-assignment/blob/master/ICP%203/documentation/4.JPG)
+
