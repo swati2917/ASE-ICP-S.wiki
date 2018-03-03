@@ -9,7 +9,8 @@ OBJECTIVE
 2.changing  the code provided by the instructor to save image to the users respective account such that 
 when he login again it should display the previously stored images
 
-NOTE: I did the ICP in the class and used the device provided by the instructor to
- deploy the app so the images below are not very  clear as they are taking from the phone.
+
 
 STEPS/ PROCEDURE:
+
+
