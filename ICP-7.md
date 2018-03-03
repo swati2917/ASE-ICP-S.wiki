@@ -20,9 +20,13 @@ CLASS ID: 45
 
 
 OBJECTIVE:
+
+
+
+
 1.TO CREATE A FIREBASE ACCOUNT
 
-2.Editing code to save to Firebase storage account
+2.EDITING THE CODE GIVEN BY INSTRUCTOR TO SAVE THE FIREBASE STORAGE ACCOUNT
 
 
 
@@ -62,7 +66,11 @@ STEPS:
 ![](https://github.com/swati2917/lab-assignment/blob/master/ICP%207/documentation/2018-03-01-PHOTO-00001600.jpg)
 
 The app looks something like this when deployed.
-Firebase is asking for registartion details.
+
+
+Firebase is asking for registartion details/Login 
+
+
 Entering email and password
 
 
