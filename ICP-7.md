@@ -15,10 +15,6 @@ Email: samhitha1190@gmail.com
 CLASS ID: 45
 
 
-Technical Partner: Name: Sneha Mishra
-Class ID: 21
-Email: smccr@mail.umkc.edu
-GitHub
 
 
 
