@@ -49,19 +49,21 @@ STEPS:
 
 ![](https://github.com/swati2917/lab-assignment/blob/master/ICP%207/documentation/2018-03-01-PHOTO-00001600.jpg)
 
-
+The app looks something like this when deployed.
+Firebase is asking for registartion details.
+Entering email and password
 
 
 ![](https://github.com/swati2917/lab-assignment/blob/master/ICP%207/documentation/2018-03-01-PHOTO-00001593.jpg)
 
 
 
-
+Taking photos 
 
 ![](https://github.com/swati2917/lab-assignment/blob/master/ICP%207/documentation/2018-03-01-PHOTO-00001592.jpg)
 
 
 
-
+Photos saved
 
 ![](https://github.com/swati2917/lab-assignment/blob/master/ICP%207/documentation/2018-03-01-PHOTO-00001591.jpg)
