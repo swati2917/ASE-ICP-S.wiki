@@ -1,8 +1,24 @@
 Name: SWATI SINGH
+
+
 CLASS ID: 35
 
+
+Email : ss3m6@umkc.edu
+
+
+
 TECHNICAL PARTNER: SAMITHA TUMMANAPALLI
+
+Email: samhitha1190@gmail.com
+
 CLASS ID: 45
+
+
+Technical Partner: Name: Sneha Mishra
+Class ID: 21
+Email: smccr@mail.umkc.edu
+GitHub
 
 
 
