@@ -1,1 +1,1 @@
-OBJECTIVE:
+![](https://github.com/swati2917/lab-assignment/blob/master/ICP%207/documentation/2018-03-01-PHOTO-00001596.jpg)OBJECTIVE:
