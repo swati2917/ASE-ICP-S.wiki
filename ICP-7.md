@@ -10,7 +10,7 @@ Email : ss3m6@umkc.edu
 
 TECHNICAL PARTNER: SAMITHA TUMMANAPALLI
 
-Email: samhitha1190@gmail.com
+Email: samhitha1193@gmail.com
 
 CLASS ID: 45
 
