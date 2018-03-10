@@ -43,3 +43,4 @@ Use of NPM to run a Node.js app
 
 ![](https://github.com/swati2917/lab-assignment/blob/master/ICP%208/documentation/2.JPG)
 
+![](https://github.com/swati2917/lab-assignment/blob/master/ICP%208/documentation/3.JPG)
