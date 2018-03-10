@@ -1,3 +1,23 @@
+Name: SWATI SINGH
+
+
+CLASS ID: 35
+
+
+Email : ss3m6@umkc.edu
+
+
+
+TECHNICAL PARTNER: SAMITHA TUMMANAPALLI
+
+Email: samhitha1193@gmail.com
+
+CLASS ID: 45
+
+
+
+
+
 OBJECTIVE:
 
 Use Node.js to make a REST call to Project's APIs, then display the results using a Client/Server model
