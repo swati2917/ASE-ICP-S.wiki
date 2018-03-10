@@ -11,7 +11,10 @@ Email : ss3m6@umkc.edu
 TECHNICAL PARTNER: SAMHITHA TUMMANAPALLI
 
 Email: sthfp@mail.umkc.edu
-GITHUB: 
+
+
+
+GITHUB: https://github.com/Samhitha1193/ase-icp/wiki/ICP8
 
 CLASS ID: 45
 
