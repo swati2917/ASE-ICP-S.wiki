@@ -1,1 +1,21 @@
 OBJECTIVE:
+
+Use Node.js to make a REST call to Project's APIs, then display the results using a Client/Server model
+
+
+FEATURES:
+Use of Node.js to host a server JavaScript file
+
+
+
+Use of Node.js to run a client JavaScript file and webpage
+
+
+
+Calling a project API using Node.js
+
+
+
+Use of NPM to run a Node.js app
+
+
