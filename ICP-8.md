@@ -8,9 +8,10 @@ Email : ss3m6@umkc.edu
 
 
 
-TECHNICAL PARTNER: SAMITHA TUMMANAPALLI
+TECHNICAL PARTNER: SAMHITHA TUMMANAPALLI
 
-Email: samhitha1193@gmail.com
+Email: sthfp@mail.umkc.edu
+GITHUB: 
 
 CLASS ID: 45
 
