@@ -15,5 +15,8 @@ OBJECTIVE
 
 
 
+![](https://github.com/swati2917/ASE-ICP-S/blob/master/ICP%209/documentation/api%20key%20generation_4.JPG)
+
+
 
 ![](https://github.com/swati2917/ASE-ICP-S/blob/master/ICP%209/documentation/adding%20collection_3.JPG)
