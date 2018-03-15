@@ -6,3 +6,9 @@ OBJECTIVE
 
 
 ![](https://github.com/swati2917/ASE-ICP-S/blob/master/ICP%209/documentation/Mlab%20account%20signup.JPG)
+
+
+
+
+
+![](https://github.com/swati2917/ASE-ICP-S/blob/master/ICP%209/documentation/creating%20new%20data%20base.JPG)
