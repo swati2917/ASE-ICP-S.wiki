@@ -12,3 +12,8 @@ OBJECTIVE
 
 
 ![](https://github.com/swati2917/ASE-ICP-S/blob/master/ICP%209/documentation/creating%20new%20data%20base.JPG)
+
+
+
+
+![](https://github.com/swati2917/ASE-ICP-S/blob/master/ICP%209/documentation/adding%20collection_3.JPG)
