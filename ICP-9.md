@@ -41,6 +41,24 @@ Create a NodeJS program that can insert and retrieve data from a MongoDB databas
 
 
 
+FEATURES:
+
+
+
+
+
+
+NodeJS based code in a Client/Server model
+
+
+
+
+
+MongoDB database
+
+
+
+
 
 
 ![](https://github.com/swati2917/ASE-ICP-S/blob/master/ICP%209/documentation/Mlab%20account%20signup.JPG)
