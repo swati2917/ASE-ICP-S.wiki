@@ -87,6 +87,11 @@ Add a collection and a user
 
 ![](https://github.com/swati2917/ASE-ICP-S/blob/master/ICP%209/documentation/api%20key%20generation_4.JPG)
 
+ Enable API access
+
+
+
+
 
 
 ![](https://github.com/swati2917/ASE-ICP-S/blob/master/ICP%209/documentation/adding%20collection_3.JPG)
