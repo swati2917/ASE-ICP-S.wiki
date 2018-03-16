@@ -95,3 +95,7 @@ Add a collection and a user
 
 
 ![](https://github.com/swati2917/ASE-ICP-S/blob/master/ICP%209/documentation/adding%20collection_3.JPG)
+
+
+Making advisable changes in the insertdata.js file
+![](https://github.com/swati2917/ASE-ICP-S/blob/master/ICP%209/documentation/insertdata.JPG)
