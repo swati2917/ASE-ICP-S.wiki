@@ -58,6 +58,13 @@ MongoDB database
 
 
 
+PROCEDURE:
+
+
+
+
+Setup a MongoLab account and database
+
 
 
 
@@ -68,6 +75,13 @@ MongoDB database
 
 
 ![](https://github.com/swati2917/ASE-ICP-S/blob/master/ICP%209/documentation/creating%20new%20data%20base.JPG)
+
+Add a collection and a user
+
+
+
+
+
 
 
 
