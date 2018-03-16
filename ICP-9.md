@@ -99,3 +99,7 @@ Add a collection and a user
 
 Making advisable changes in the insertdata.js file
 ![](https://github.com/swati2917/ASE-ICP-S/blob/master/ICP%209/documentation/insertdata.JPG)
+
+Mongoconnection.js file 
+
+![](https://github.com/swati2917/ASE-ICP-S/blob/master/ICP%209/documentation/Mongoconnectionjs.JPG)
