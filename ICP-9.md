@@ -1,17 +1,42 @@
 Name: Swati Singh
+
+
+
+
 Class ID: 38
+
+
+
 Email: ss3m6@mail.umkc.edu
+
+
 Professor: Yugyung Lee
 
 
+
+
 Technical Partner: Name: Samhitha Tummanapalli
+
+
+
+
 Class ID: 45
-Email: smccr@mail.umkc.edu
+
+
+
+Email: sthfp@mail.umkc.edu
+
+
+
+
 
 
 
 
 OBJECTIVE
+
+
+Create a NodeJS program that can insert and retrieve data from a MongoDB database
 
 
 
