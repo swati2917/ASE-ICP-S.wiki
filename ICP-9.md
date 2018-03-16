@@ -103,3 +103,7 @@ Making advisable changes in the insertdata.js file
 Mongoconnection.js file 
 
 ![](https://github.com/swati2917/ASE-ICP-S/blob/master/ICP%209/documentation/Mongoconnectionjs.JPG)
+
+Search.js file. Putting in the required credentials
+
+![](https://github.com/swati2917/ASE-ICP-S/blob/master/ICP%209/documentation/searchjs.JPG)
